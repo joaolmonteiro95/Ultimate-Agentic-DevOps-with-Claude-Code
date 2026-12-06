@@ -35,6 +35,11 @@ Two MCP servers are configured for Claude Code:
 
 AWS credentials and region are configured in `.claude/settings.local.json` (gitignored), not in `.mcp.json`. This keeps secrets out of version control and provides a single source of truth for all tools.
 
+### MCP Lookup Priority
+- For questions about Terraform resources, arguments, providers, or modules, query the **terraform** MCP server first (`search_provider_docs`, `get_provider_details`, `search_modules`) before answering from memory.
+- For AWS API or service questions, query the **aws** MCP server first (`search_documentation`, `read_documentation`).
+- Answer from memory only when neither server covers the question, and say so.
+
 ## Custom Agents (`.claude/agents/`)
 
 This project has 4 specialized subagents. Use them by name when delegating tasks:
