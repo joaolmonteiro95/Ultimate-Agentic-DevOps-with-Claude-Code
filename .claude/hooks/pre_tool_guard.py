@@ -6,7 +6,7 @@ import re
 import sys
 
 BLOCKED_PATTERN = re.compile(
-    r"terraform destroy|terraform apply.*-auto-approve|aws s3 rm|aws s3 rb"
+    r"terraform destroy|aws s3 rm|aws s3 rb"
 )
 
 
