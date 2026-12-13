@@ -4,7 +4,9 @@
 
 locals {
   github_oidc_url = "https://token.actions.githubusercontent.com"
-  github_repo_sub = "repo:joaolmonteiro95/Ultimate-Agentic-DevOps-with-Claude-Code:ref:refs/heads/main"
+  # Immutable subject form is required because the repo uses immutable subject claims
+  # (owner ID 283625671, repo ID 1473316264); the legacy owner/repo form no longer matches.
+  github_repo_sub = "repo:joaolmonteiro95@283625671/Ultimate-Agentic-DevOps-with-Claude-Code@1473316264:ref:refs/heads/main"
 }
 
 # If this provider already exists in the account, import it before applying:
