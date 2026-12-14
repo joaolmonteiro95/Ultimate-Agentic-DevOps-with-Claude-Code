@@ -2,7 +2,7 @@
 name: drift-detector
 description: Detects infrastructure drift between Terraform state and actual AWS resources. Use proactively before deployments or on a regular schedule.
 tools: Bash, Read
-model: haiku
+model: inherit
 memory: project
 ---
 

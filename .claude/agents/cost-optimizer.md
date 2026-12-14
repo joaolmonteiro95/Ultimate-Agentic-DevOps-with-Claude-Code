@@ -2,7 +2,7 @@
 name: cost-optimizer
 description: Reviews Terraform infrastructure for cost optimization opportunities. Use after terraform apply or when reviewing infrastructure costs.
 tools: Read, Grep, Glob
-model: haiku
+model: inherit
 memory: project
 ---
 

@@ -2,7 +2,7 @@
 name: security-auditor
 description: Audits Terraform infrastructure for security issues. Use proactively after generating or modifying Terraform files.
 tools: Read, Grep, Glob
-model: sonnet
+model: inherit
 memory: project
 ---
 
