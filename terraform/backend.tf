@@ -12,12 +12,12 @@
 # The state bucket and DynamoDB lock table must already exist before step 3.
 # Do not commit terraform.tfstate files to git.
 
-# terraform {
-#   backend "s3" {
-#     bucket         = "joaoportfolio-site-terraform-state"   # replace with your state bucket
-#     key            = "joaoportfolio-site/terraform.tfstate"
-#     region         = "eu-west-1"
-#     dynamodb_table = "joaoportfolio-site-terraform-locks"   # replace with your lock table
-#     encrypt        = true
-#   }
-# }
+terraform {
+  backend "s3" {
+    bucket       = "joaoportfolio-site-terraform-state"
+    key          = "cloudfront-site/terraform.tfstate"
+    region       = "eu-west-1"
+    encrypt      = true
+    use_lockfile = true
+  }
+}
